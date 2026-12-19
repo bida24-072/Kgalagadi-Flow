@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pump Calculator | Kgalagadi Flow &amp; Solar</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="index.html" class="logo">Kgalagadi Flow<span>Solar &amp; Borehole Systems</span></a>
+      <ul class="nav" id="mainNav">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="systems.html">Systems</a></li>
+        <li><a href="calculator.html" class="active">Pump Calculator</a></li>
+        <li><a href="projects.html">Field Log</a></li>
+        <li><a href="quote.html">Get Quote</a></li>
+      </ul>
+      <button id="navToggle" class="nav-toggle">Menu</button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Solar Pump Sizer</h1>
+      <p>Enter your borehole depth and daily water target for an instant kit recommendation.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap grid-2">
+      <form id="pumpCalcForm" class="form-stack">
+        <div class="field">
+          <label for="depth">Pump Depth (metres)</label>
+          <input type="number" id="depth" value="50" min="5" max="180" required>
+        </div>
+        <div class="field">
+          <label for="elevation">Tank Stand Height (metres)</label>
+          <input type="number" id="elevation" value="6" min="0" max="40" required>
+        </div>
+        <div class="field">
+          <label for="litres">Daily Water Needed (Litres)</label>
+          <input type="number" id="litres" value="8000" min="1000" max="40000" step="500" required>
+        </div>
+        <button type="submit" class="btn btn-accent">Calculate Kit</button>
+      </form>
+
+      <div class="calc-result">
+        <h3>Recommended Spec</h3>
+        <div class="calc-row"><span>Total Dynamic Head</span><strong id="outHead">64 m</strong></div>
+        <div class="calc-row"><span>Pump Class</span><strong id="outPump">1.5kW Submersible AC/DC</strong></div>
+        <div class="calc-row"><span>Solar Array</span><strong id="outPanels">4 × 550W Mono</strong></div>
+        <div class="calc-row"><span>Estimate</span><strong id="outEst">P36,000 – P44,000</strong></div>
+        <div style="margin-top:20px;">
+          <a id="calcWaBtn" href="https://wa.me/26772706831?text=Kgalagadi%20Flow%20Quote%20Request" target="_blank" class="btn btn-accent">Send Spec to WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-base">
+        <span>&copy; 2026 Kgalagadi Flow &amp; Solar</span>
+        <span>WhatsApp:  +267 72 706 831</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
